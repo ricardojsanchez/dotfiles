@@ -1,0 +1,2 @@
+# ~/.bashrc — shim to load XDG config (kept minimal)
+[ -f "$HOME/.config/bash/bashrc" ] && . "$HOME/.config/bash/bashrc"

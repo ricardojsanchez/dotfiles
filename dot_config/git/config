@@ -1,0 +1,28 @@
+# ~/.config/git/config
+[user]
+	# Optional: set per-repo via git config in the seed step; leave placeholders here if desired.
+	name = YOUR_NAME
+	email = your.email@example.com
+
+[init]
+	defaultBranch = main
+
+[pull]
+	rebase = false
+
+[push]
+	autoSetupRemote = true
+
+[core]
+	editor = vim
+
+[merge]
+	tool = vimdiff
+
+# If using SSH commit signing with 1Password agent:
+# [gpg]
+#    format = ssh
+# [user]
+#    signingkey = ssh-ed25519 AAAA... (public key)
+# [commit]
+#    gpgsign = true

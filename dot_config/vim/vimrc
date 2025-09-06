@@ -1,0 +1,24 @@
+\" ~/.config/vim/vimrc — minimal sane defaults
+set nocompatible
+set number
+set relativenumber
+set tabstop=4
+set shiftwidth=4
+set expandtab
+set smartindent
+set autoindent
+set nowrap
+set ignorecase smartcase
+set incsearch hlsearch
+set termguicolors
+syntax on
+filetype plugin indent on
+
+" Better splits
+set splitbelow splitright
+
+" Leader
+let mapleader=","
+
+" Quick saves
+nnoremap <leader>w :w<CR>

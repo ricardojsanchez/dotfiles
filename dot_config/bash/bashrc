@@ -1,0 +1,14 @@
+# ~/.config/bash/bashrc
+# History & completion
+shopt -s histappend cmdhist checkwinsize
+HISTCONTROL=ignoredups:erasedups
+HISTSIZE=10000
+HISTFILESIZE=20000
+
+# Prompt
+PS1='\u@\h:\w$ '
+
+# Source aliases & functions
+for f in "$HOME/.config/bash/aliases.d/"*.bash; do
+  [ -r "$f" ] && . "$f"
+done

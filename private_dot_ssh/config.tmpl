@@ -1,0 +1,24 @@
+# ~/.ssh/config (managed by chezmoi) — 1Password SSH agent recommended
+Host *
+  ServerAliveInterval 60
+  ServerAliveCountMax 120
+  TCPKeepAlive yes
+  # Use 1Password SSH agent (enable in 1Password app settings)
+  IdentityAgent "~/.1password/agent.sock"
+  IdentitiesOnly yes
+
+# Examples:
+# Host aws-bastion
+#   HostName bastion.example.aws
+#   User ec2-user
+#   Port 22
+#
+# Host gcp-bastion
+#   HostName bastion.yourproject.region.c.example.internal
+#   User youruser
+#   ProxyJump aws-bastion
+#
+# Host your-private-host
+#   HostName 10.0.0.10
+#   User ubuntu
+#   ProxyJump aws-bastion

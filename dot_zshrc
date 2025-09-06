@@ -1,0 +1,2 @@
+# ~/.zshrc — shim to load XDG config (kept minimal)
+[ -f "$HOME/.config/zsh/zshrc" ] && . "$HOME/.config/zsh/zshrc"

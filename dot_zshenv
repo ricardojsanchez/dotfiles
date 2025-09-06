@@ -1,0 +1,16 @@
+# ~/.zshenv — minimal env, loaded by all zsh invocations
+export ZDOTDIR="$HOME/.config/zsh"
+export XDG_CONFIG_HOME="${HOME}/.config"
+export XDG_DATA_HOME="${HOME}/.local/share"
+export XDG_CACHE_HOME="${HOME}/.cache"
+
+# Go (installed via Homebrew)
+export GOPATH="${HOME}/.local/share/go"
+# Homebrew go GOROOT:
+if [ -d "/opt/homebrew/opt/go/libexec" ]; then
+  export GOROOT="/opt/homebrew/opt/go/libexec"
+fi
+export PATH="$GOPATH/bin:$PATH"
+
+# 1Password SSH agent (optional; enable in 1Password app)
+export SSH_AUTH_SOCK="${HOME}/.1password/agent.sock"
